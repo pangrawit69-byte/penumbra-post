@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Penumbra Post — a moonlight stealth game</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game-canvas" width="1280" height="720"></canvas>
+  <div id="hud" aria-hidden="true">
+    <div id="hud-left">
+      <span id="hud-level">Garden I</span>
+      <span id="hud-seals" title="Moon seals"></span>
+      <span id="hud-pebbles" title="Pebbles"></span>
+    </div>
+    <div id="hud-center"><span id="hud-objective"></span></div>
+    <div id="hud-right">
+      <span id="hud-eye" title="Detection"></span>
+      <span id="hud-time">0:00</span>
+    </div>
+  </div>
+  <div id="banner" class="hidden">
+    <h1 id="banner-title">Penumbra Post</h1>
+    <p id="banner-text"></p>
+    <p id="banner-keys"></p>
+  </div>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
